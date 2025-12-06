@@ -5,3 +5,4 @@
 5. Class components
 6. Form handling
 7. Build sample todo app by store tasks to lacal storage and read from local storage to display
+8. Fetch data from API
